@@ -1,0 +1,26 @@
+# Heavy dataset files
+final_dataset_eda.joblib
+*.csv
+*.zip
+*.7z
+*.rar
+
+# Virtual environments
+ml-env/
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints & cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.ipython/
+.jupyter/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
